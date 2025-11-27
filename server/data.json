@@ -1,0 +1,43 @@
+
+[
+  {
+    "dishId": "1",
+    "dishName": "Jeera Rice",
+    "imageUrl": "https://i.imgur.com/PCp52f8.jpg",
+    "isPublished": true,
+    "description": "Aromatic Indian rice dish made with cumin seeds.",
+    "price": 8.99
+  },
+  {
+    "dishId": "2",
+    "dishName": "Paneer Tikka",
+    "imageUrl": "https://i.imgur.com/1u4T2ee.jpg",
+    "isPublished": true,
+    "description": "Cubes of paneer marinated in spices and grilled in a tandoor.",
+    "price": 12.99
+  },
+  {
+    "dishId": "3",
+    "dishName": "Rabdi",
+    "imageUrl": "https://i.imgur.com/pBHe433.jpg",
+    "isPublished": true,
+    "description": "A sweet, condensed-milk-based dish, originating from the Indian subcontinent.",
+    "price": 6.99
+  },
+  {
+    "dishId": "4",
+    "dishName": "Chicken Biryani",
+    "imageUrl": "https://i.imgur.com/0o3w81C.jpg",
+    "isPublished": true,
+    "description": "A savory chicken and rice dish that includes layers of chicken, rice, and aromatics that are steamed together.",
+    "price": 15.99
+  },
+  {
+    "dishId": "5",
+    "dishName": "Alfredo Pasta",
+    "imageUrl": "https://i.imgur.com/AkKutZa.jpg",
+    "isPublished": true,
+    "description": "A classic Italian pasta dish made with fettuccine, butter, and Parmesan cheese.",
+    "price": 14.99
+  }
+]
